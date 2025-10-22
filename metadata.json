@@ -1,0 +1,5 @@
+{
+  "name": "Enzo Miguel",
+  "description": "Uma aplicação web que converte um texto longo em narrações de áudio de alta qualidade. O texto é dividido em partes, e o áudio de cada parte é gerado sequencialmente, permitindo ouvir e baixar os áudios enquanto os outros ainda estão sendo processados.",
+  "requestFramePermissions": []
+}
